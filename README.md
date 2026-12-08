@@ -3,7 +3,7 @@
 Andhra Pradesh, India · krishnareddy8896@gmail.com · https://github.com/krishnareddy8896-a11y
 
 ## About Me
-Computer Science and Data Science graduate (B.Tech, BVSR Engineering College, JNTUK, 2022–2026) focused on building full-stack web applications with React, Python, Django REST Framework, and SQL databases. Experienced in developing REST APIs, JWT authentication, role-based access control, CRUD workflows, search/filtering/sorting, and responsive user interfaces.
+Full Stack Developer with hands-on experience building web applications using modern frontend and backend technologies. Skilled in developing responsive user interfaces, creating APIs, and working with databases. Focused on writing reliable code and delivering practical solutions.
 
 ## Featured Projects
 - **Task Manager** *(React, JavaScript, HTML, CSS, Python, Django, Django REST Framework, PostgreSQL, JWT, Swagger)*
